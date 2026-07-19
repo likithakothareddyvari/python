@@ -1,0 +1,9 @@
+#int,float,decimal,boolean,list
+print(type(100))
+print(type("100"))
+print(type(10.5))
+print(type(False))
+Student_name="likitha"
+Student_age=18
+print(type(Student_name))
+print(type(Student_age))
