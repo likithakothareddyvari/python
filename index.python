@@ -1,4 +1,0 @@
-num1 = float(input("Entre first number: "))
-num2 = float(input("Enter secound number: "))
-sum = num1 + num2
-print("The sum is:", sum)

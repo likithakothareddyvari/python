@@ -1,4 +1,0 @@
-student_name="likitha"
-student_age=18
-print("student_name")
-print(student_age)

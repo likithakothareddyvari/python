@@ -1,6 +1,0 @@
-print("Name = likitha")
-print("Roll number = 25102A070015")
-print("Branch = school of computing")
-print("Deparment = cloud computing")
-print("Collage = Mohan Babu University")
-print("Fav programing = java")
